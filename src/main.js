@@ -4,7 +4,7 @@ import './style.css'
 import { Homepage } from './pages/home.js'
 import { products } from './pages/products.js'
 import { cart } from './pages/cart.js'
-import { profilepage } from './pages/profile.js'
+import { profile } from './pages/profile.js'
 
 function render() {
     const path = window.location.pathname
@@ -16,7 +16,7 @@ function render() {
     } else if (path === '/cart') {
         cart()
     } else if (path === '/profile') {
-        profilepage()
+        profile()
     } else {
         document.querySelector('#app').innerHTML = `
             <h1 class="text-2xl font-bold p-5">
