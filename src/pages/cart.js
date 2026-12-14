@@ -13,7 +13,7 @@ export function cart() {
                 <a href="/">หน้าหลัก</a>
                 <a href="/products">สินค้า</a>
                 <a href="/cart">ตะกร้า</a>
-                <a href="/admin">แอดมิน</a>
+                <a href="/profile">โปรไฟล์</a>
             </div>
         </nav>
 

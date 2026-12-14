@@ -8,7 +8,7 @@ export function Homepage() {
                 <a href="/" class="hover:text-yellow-400">หน้าหลัก</a>
                 <a href="/products" class="hover:text-yellow-400">สินค้า</a>
                 <a href="/cart" class="hover:text-yellow-400">ตะกร้า</a>
-                <a href="/admin" class="hover:text-yellow-400">แอดมิน</a>
+                <a href="/home" class="hover:text-yellow-400">แอดมิน</a>
             </div>
         </nav>
 
