@@ -1,6 +1,8 @@
 import './style.css'
 import { Homepage } from "./pages/home";
 import { profilepage } from "./pages/profile";
+import { cart } from './pages/cart';
+import { products } from './pages/products';
 
 function render(){
     const path = window.location.pathname
