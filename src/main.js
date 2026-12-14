@@ -9,18 +9,13 @@ function render(){
     console.log(path)
     if(path=='/'){
       Homepage()
+      if(path=='/cart'){
+      cart()
+      }
     }else if(path == '/profile'){
         profilepage()
     }else{
         document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
-    }
-    if(path=='/cart'){
-      cart()
-    }else if(path == '/cart'){
-        cart()
-    }else{
-        document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
-    }
 }
 
 render()
