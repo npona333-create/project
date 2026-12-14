@@ -17,7 +17,7 @@ export function products() {
             id: 3,
             name: 'รองเท้า',
             price: 590,
-            image: '/images(1).jpg'
+            image: '/images (2).jpg'
         }
     ]
 
