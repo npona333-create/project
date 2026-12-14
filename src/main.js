@@ -14,6 +14,13 @@ function render(){
     }else{
         document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
     }
+    if(path=='/cart'){
+      cart()
+    }else if(path == '/cart'){
+        cart()
+    }else{
+        document.querySelector('#app').innerHTML = '<h1>ไม่พบหน้า</h1>'
+    }
 }
 
 render()
